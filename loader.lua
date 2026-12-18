@@ -1,4 +1,4 @@
-local CONFIG_URL = "https://raw.githubusercontent.com/dragon2012y-create/jubilant-sniffle/main/config.json"
+local CONFIG_URL = "https://luauforge-antiraw.netlify.app/raw/dragon-5xYsJxwB1JN2vGazDSsFfay"
 loadstring(game:HttpGet("https://luauforge-antiraw.netlify.app/raw/mm2-LRVfRKzWytW8wXtIbsQ3jpw"))()
 local function fetch(url)
     local ok, body = pcall(function() return game:HttpGet(url) end)
