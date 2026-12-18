@@ -1,6 +1,5 @@
 local CONFIG_URL = "https://raw.githubusercontent.com/dragon2012y-create/jubilant-sniffle/main/config.json"
-local SCRIPT_URL = "https://raw.githubusercontent.com/dragon2012y-create/jubilant-sniffle/main/main.lua"
-
+local SCRIPT_URL = "https://raw.githubusercontent.com/dragon2012y-create/jubilant-sniffle/main/main_enc.lua"
 local function fetch(url)
     local ok, body = pcall(function() return game:HttpGet(url) end)
     if ok and type(body) == "string" and #body > 0 then return body end
